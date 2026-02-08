@@ -4,7 +4,7 @@
     --primary-color: #EDEDCE;
     --secondary-color: #629FAD;
     --tertiary-color: #0C2C55;
-    --background-color: 296374;
+    --background-color: #296374;
     --border-color: #ddd;
     --text-color: #333;
     --label-color: #555;
@@ -19,7 +19,6 @@
 
 body {
     font-family: 'Roboto', sans-serif;
-    background-color: var(--primry-color);
     color: var(--text-color);
     margin: 0;
     padding: 0;
@@ -67,7 +66,6 @@ p {
     color: var(--label-color);
     opacity: 0.8;
     text-align: center;
-    font-size: var(--font-size-small);
 }
 
 .email, .password {
@@ -75,9 +73,8 @@ p {
     font-size: var(--font-size-small);
     color: var(--label-color);
     margin-bottom: var(--spacing-small);
-    color: var(--text-color);
     font-weight: bold;
-    font-family:    Arial, sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 input[type="text"], input[type="password"] {
@@ -87,7 +84,46 @@ input[type="text"], input[type="password"] {
     border: 2px solid var(--border-color);
     border-radius: 1rem;
     font-size: var(--font-size-medium);
+    
 }
+
+input[type="text"]:focus, input[type="password"]:focus {
+     border-color: var(--primary-color);
+     box-shadow: 0 0 1rem rgba(0, 123, 255, 0.25);
+}
+
+/* .eye-icon {
+  position: absolute;
+  right: 31.5rem;
+  top: 45%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  user-select: none;
+} */
+
+.fa-eye-slash, .fa-eye {
+    cursor: pointer;
+    margin-left: -35px;
+    position: relative;
+    z-index: 10;
+}
+
+.fa-eye-slash:hover, .fa-eye:hover {
+    opacity: 0.7;
+    transition: opacity 0.2s;
+}
+
+/* .fa-duotone {
+    position: absolute;
+    right: 31.5rem;
+    top: 45%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    user-select: none;
+    font-size: var(--font-size-medium);
+    color: var(--label-color);
+} */
+
 
 button {
     width: 97%;
@@ -133,7 +169,7 @@ div{
 }
 
 .social-icons {
-    margin-top: var(--spacing-medium);
+    margin-top: var(--spacing-large);
     margin-bottom: var(--font-size-small);
     text-align: center;
 }
@@ -142,7 +178,7 @@ a {
     color: var(--secondary-color);
     text-decoration: none;
     font-weight: bold;
-    margin-top: 20rem;
+    margin-top: 0;
     text-align: right;
     cursor: pointer;
 }
